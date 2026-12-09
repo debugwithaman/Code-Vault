@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/debugwithaman/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/debugwithaman/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/debugwithaman/DSA-Journey/tree/master/0042-trapping-rain-water) |
+| [0137-single-number-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0137-single-number-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0287-find-the-duplicate-number) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/debugwithaman/DSA-Journey/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0287-find-the-duplicate-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/debugwithaman/DSA-Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
