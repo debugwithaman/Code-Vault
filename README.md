@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/debugwithaman/DSA-Journey/tree/master/0007-reverse-integer) |
 | [0171-excel-sheet-column-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/debugwithaman/DSA-Journey/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/debugwithaman/DSA-Journey/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/debugwithaman/DSA-Journey/tree/master/0412-fizz-buzz) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0137-single-number-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/debugwithaman/DSA-Journey/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/debugwithaman/DSA-Journey/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0287-find-the-duplicate-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/debugwithaman/DSA-Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Pigeonhole Principle
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/debugwithaman/DSA-Journey/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
