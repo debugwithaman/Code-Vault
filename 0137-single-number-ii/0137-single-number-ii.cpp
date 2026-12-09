@@ -1,16 +1,19 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        unordered_map<int,int>mp;
-       for(int num : nums) {
-        mp[num]++;
-       } 
+        int result = 0;
 
-       for(auto p: mp){
-        if(p.second == 1){
-            return p.first;
+        for(int i=0;i<32;i++){
+            int sum =0;
+            for(int num:nums){
+                if(((num>> i) & 1) == 1){
+                   sum++;
+                }
+            }
+                if(sum%3 != 0){
+                    result |= (1<<i);
+                }
         }
-       }
-        return -1;
+        return result;
     }
 };
