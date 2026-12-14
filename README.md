@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/debugwithaman/DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/debugwithaman/DSA-Journey/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/debugwithaman/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/debugwithaman/DSA-Journey/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/debugwithaman/DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/debugwithaman/DSA-Journey/tree/master/0125-valid-palindrome) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/debugwithaman/DSA-Journey/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/debugwithaman/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/debugwithaman/DSA-Journey/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/debugwithaman/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0137-single-number-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0137-single-number-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/debugwithaman/DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/debugwithaman/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/debugwithaman/DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/debugwithaman/DSA-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0142-linked-list-cycle-ii) |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/debugwithaman/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/debugwithaman/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/debugwithaman/DSA-Journey/tree/master/0455-assign-cookies) |
