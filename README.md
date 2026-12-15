@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/debugwithaman/DSA-Journey/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/debugwithaman/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/debugwithaman/DSA-Journey/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/debugwithaman/DSA-Journey/tree/master/0876-middle-of-the-linked-list) |
 ## String
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/debugwithaman/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/debugwithaman/DSA-Journey/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/debugwithaman/DSA-Journey/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/debugwithaman/DSA-Journey/tree/master/0860-lemonade-change) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/debugwithaman/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0287-find-the-duplicate-number) |
+| [0349-intersection-of-two-arrays](https://github.com/debugwithaman/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/debugwithaman/DSA-Journey/tree/master/0704-binary-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/debugwithaman/DSA-Journey/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/debugwithaman/DSA-Journey/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/debugwithaman/DSA-Journey/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/debugwithaman/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/debugwithaman/DSA-Journey/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/debugwithaman/DSA-Journey/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/debugwithaman/DSA-Journey/tree/master/0409-longest-palindrome) |
@@ -130,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/debugwithaman/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/debugwithaman/DSA-Journey/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/debugwithaman/DSA-Journey/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/debugwithaman/DSA-Journey/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
