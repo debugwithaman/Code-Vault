@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/debugwithaman/DSA-Journey/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/debugwithaman/DSA-Journey/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/debugwithaman/DSA-Journey/tree/master/0049-group-anagrams) |
+| [0136-single-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0137-single-number-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/debugwithaman/DSA-Journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/debugwithaman/DSA-Journey/tree/master/0217-contains-duplicate) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/debugwithaman/DSA-Journey/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/debugwithaman/DSA-Journey/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/debugwithaman/DSA-Journey/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/debugwithaman/DSA-Journey/tree/master/0231-power-of-two) |
