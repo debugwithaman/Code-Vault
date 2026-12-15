@@ -1,19 +1,11 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        unordered_map<int,int> freq;
-        int n = nums.size();
-
-        for(int i=0;i<n;i++){
-            freq[nums[i]]++;
-        }
-
-        for(auto it : freq)
-        {
-            if(it.second == 1){
-                return it.first;
-            }
-        }
-        return {};
+     int res=0;
+     int n= nums.size();
+     for(int it:nums){
+        res = res ^ it;
+     }   
+     return res;
     }
 };
