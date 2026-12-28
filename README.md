@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/debugwithaman/DSA-Journey/tree/master/0709-to-lower-case) |
 | [1189-maximum-number-of-balloons](https://github.com/debugwithaman/DSA-Journey/tree/master/1189-maximum-number-of-balloons) |
 | [2942-find-words-containing-character](https://github.com/debugwithaman/DSA-Journey/tree/master/2942-find-words-containing-character) |
+| [3894-traffic-signal-color](https://github.com/debugwithaman/DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/debugwithaman/DSA-Journey/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/debugwithaman/DSA-Journey/tree/master/2235-add-two-integers) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/debugwithaman/DSA-Journey/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3894-traffic-signal-color](https://github.com/debugwithaman/DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/debugwithaman/DSA-Journey/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/debugwithaman/DSA-Journey/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/debugwithaman/DSA-Journey/tree/master/1929-concatenation-of-array) |
+| [3894-traffic-signal-color](https://github.com/debugwithaman/DSA-Journey/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
 | ------- |
